@@ -1,6 +1,6 @@
 # Nojtch
 
-A Dynamic Island for your Mac's notch, plus lock screen widgets and handy tools. Needs **macOS 26 (Tahoe)**, on Apple Silicon or Intel.
+A Dynamic Island for your Mac's notch, plus lock screen widgets and handy tools. Works on **macOS 26 (Tahoe) or later, including macOS 27**, on Apple Silicon or Intel.
 
 This repository only hosts Nojtch's downloads and its update feed. The source code is private.
 
