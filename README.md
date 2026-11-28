@@ -18,4 +18,9 @@ You only do steps 2–4 once. After that, Nojtch updates itself (Settings › Up
 
 Settings › General › **Uninstall Nojtch…** removes Nojtch and everything it saved on your Mac.
 
+## Problems and privacy
+
+- **Found a problem?** N menu › **Report a Problem…**, or [open an issue](../../issues/new).
+- **Privacy:** what Nojtch keeps on your Mac and the little it sends: [PRIVACY.md](PRIVACY.md).
+
 Copyright © 2026. All rights reserved.
