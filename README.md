@@ -1,26 +1,47 @@
 # Nojtch
 
-A Dynamic Island for your Mac's notch, plus lock screen widgets and handy tools. Works on **macOS 26 (Tahoe) or later, including macOS 27**, on Apple Silicon or Intel.
+A Dynamic Island for your Mac's notch, plus lock screen widgets and handy tools.
 
-This repository only hosts Nojtch's downloads and its update feed. The source code is private.
+This page is where you download Nojtch. The source code is private.
 
-## Install
+## Download
 
-1. Download the newest **Nojtch-x.y.z.pkg** from [Releases](../../releases/latest).
-2. Double-click it. macOS says it's **"Not Opened"** because Apple hasn't verified it yet. Click **Done**.
-3. Open **System Settings › Privacy & Security**, scroll to **Security**, and click **Open Anyway** next to the installer's name. Enter your password or use Touch ID.
-4. Click **Open Anyway** again, then **Continue** and **Install**.
-5. Open **Nojtch** from Applications and look for the **N** in your menu bar.
+**[Download the newest Nojtch](../../releases/latest)**, then click the **.dmg** file under **Assets**.
 
-You only do steps 2–4 once. After that, Nojtch updates itself (Settings › Updates).
+Works on Macs with **macOS 26 (Tahoe) or newer**, with an Apple chip or Intel.
 
-## Uninstall
+## Install it (first time only, about 2 minutes)
 
-Settings › General › **Uninstall Nojtch…** removes Nojtch and everything it saved on your Mac.
+1. Open the file you downloaded, **Nojtch-x.y.z.dmg**.
+2. Drag the **Nojtch** icon onto the **Applications** folder.
+3. Open **Nojtch** from your **Applications** folder.
+4. A message says **"Nojtch" Not Opened**. That's normal. Click **Done**.
+5. Open **System Settings**, click **Privacy & Security**, and scroll to the bottom.
+6. Next to **"Nojtch" was blocked**, click **Open Anyway**. Type your Mac password if asked, then click **Open Anyway** again.
+7. Look for the **N** at the top of your screen. That's Nojtch. Move your pointer to the top middle of the screen to open it.
 
-## Problems and privacy
+**Why the warning?** Nojtch isn't from the App Store, and Apple hasn't reviewed it yet. You only do steps 4 to 6 once.
 
-- **Found a problem?** N menu › **Report a Problem…**, or [open an issue](../../issues/new).
-- **Privacy:** what Nojtch keeps on your Mac and the little it sends: [PRIVACY.md](PRIVACY.md).
+## Already have Nojtch?
+
+You don't need to download anything. Nojtch updates itself. To check now, click the **N** at the top of your screen, then **Settings › Updates › Check for Updates**.
+
+## Need help?
+
+Click the **N** at the top of your screen, then **Report a Problem…**. You can also [tell us here](../../issues/new).
+
+**Privacy:** what Nojtch keeps on your Mac, and the little it sends: [PRIVACY.md](PRIVACY.md).
+
+## Remove Nojtch
+
+Click the **N** › **Settings › General › Uninstall Nojtch…**. It removes Nojtch and everything it saved.
+
+## For advanced users
+
+Instead of steps 4 to 6, you can run this in Terminal after step 2:
+
+```sh
+xattr -dr com.apple.quarantine /Applications/Nojtch.app && open /Applications/Nojtch.app
+```
 
 Copyright © 2026. All rights reserved.
